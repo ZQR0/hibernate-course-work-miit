@@ -15,7 +15,7 @@ public interface RentRepository {
     List<RentEntity> findByRentDate(LocalDate rentDate);
     List<RentEntity> findByLeavingDate(LocalDate leavingDate);
     List<RentEntity> findByPayed(boolean payed);
-    RentEntity insert(RentEntity rent);                    // возвращает сохранённую сущность с id
+    RentEntity insert(RentEntity rent);
     int batchInsert(java.util.Set<RentEntity> rents);
     boolean updateRent(RentEntity rent);
     boolean deleteById(int id);
@@ -24,7 +24,7 @@ public interface RentRepository {
     boolean rentHouse(int housingId, String guestPassportSeries, String guestPassportNumber,
                       LocalDate rentDate, LocalDate leavingDate);
     boolean payRent(int rentId, String guestPassportSeries, String guestPassportNumber);
-    BigDecimal totalSumOfRents();                          // сумма всех оплаченных аренд
-    boolean addServicesToRent(int housingId, int rentId);  // заглушка из оригинала
-    boolean finishRent(int rentId, String guestPassportSeries, String guestPassportNumber); // выселить гостя, освободить жильё
+    BigDecimal totalSumOfRents();
+    boolean addServicesToRent(int housingId, int rentId);
+    boolean finishRent(int rentId, String guestPassportSeries, String guestPassportNumber);
 }

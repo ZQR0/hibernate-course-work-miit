@@ -76,6 +76,7 @@ public class CampRepositoryImpl extends BaseRepository<CampEntity, Integer> impl
 
         CampEntity toUpdate = this.findByCampName(oldName)
                 .orElseThrow(() -> new NullPointerException("No camp found"));
+        toUpdate.setCampName(newName);
         CampEntity updated = this.update(toUpdate);
 
         return updated.getCampName().equals(newName);

@@ -10,7 +10,7 @@ public interface ServiceRepository {
     Optional<ServiceEntity> findById(Integer id);
     List<ServiceEntity> findByHousingId(int housingId);
     List<ServiceEntity> findByType(String type);
-    ServiceEntity insert(ServiceEntity service);           // возвращает сохранённую сущность с id
+    ServiceEntity insert(ServiceEntity service);
     int batchInsert(java.util.Set<ServiceEntity> services);
     boolean updateService(ServiceEntity service);
     boolean deleteById(int id);

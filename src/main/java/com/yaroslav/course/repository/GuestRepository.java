@@ -10,7 +10,7 @@ public interface GuestRepository {
     Optional<GuestEntity> findById(Integer id);
     Optional<GuestEntity> findByPassportSeriesAndPassportNumber(String passportSeries, String passportNumber);
     List<GuestEntity> findAllByFullName(String lastName, String firstName, String patronymic);
-    GuestEntity insert(GuestEntity guest);                 // возвращает сохранённую сущность с id
+    GuestEntity insert(GuestEntity guest);
     int batchInsert(java.util.Set<GuestEntity> guests);
     boolean updateGuest(GuestEntity guest);
     boolean deleteById(int id);

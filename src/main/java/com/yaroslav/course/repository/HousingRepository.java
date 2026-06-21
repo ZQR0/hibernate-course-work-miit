@@ -13,10 +13,10 @@ public interface HousingRepository {
     List<HousingEntity> findByHousingType(String housingType);
     List<HousingEntity> findByCondition(String condition);
     List<HousingEntity> findByBusyness(boolean busyness);
-    HousingEntity insert(HousingEntity housing);           // возвращает сохранённую сущность с id
+    HousingEntity insert(HousingEntity housing);
     int batchInsert(java.util.Set<HousingEntity> housings);
     boolean updateHousing(HousingEntity housing);
     boolean deleteById(int id);
-    List<String> topThreeMostPopularHousingTypes();       // например, ["Домик 15", "Палатка 8", "Номер 5"]
-    long countAvailableHousingInCamp(int campId);         // количество свободного жилья (busyness = false) в лагере
+    List<String> topThreeMostPopularHousingTypes();
+    long countAvailableHousingInCamp(int campId);
 }
