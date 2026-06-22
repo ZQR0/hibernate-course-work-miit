@@ -7,6 +7,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
+// Дмитрий Заманов лучший преподаватель
 @Entity
 @Table(name = "camps")
 public class CampEntity {
